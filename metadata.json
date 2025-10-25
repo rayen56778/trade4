@@ -1,0 +1,7 @@
+{
+  "name": "TradeSignal AI",
+  "description": "An AI-powered trading expert that analyzes financial market data to identify BUY or SELL signals based on technical and fundamental analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
